@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Hezekiah Dike</title>
+    <link href="./assets/css/output.css" rel="stylesheet">
+
+
+    <link href="./assets/css/output.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+        <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+
+    <style>
+        .show{
+            display: block;
+        }
+    </style>
+
+</head>
+<body class="m-0 p-0 box-border text-[Work Sans]">
+    <nav class="flex flex-row sticky top-0 w-[100%] bg-white justify-between px-8 lg:px-20 py-8  ">
+        <div class="">
+            <a href="index.html" class="flex flex-row gap-1.5">
+                <div class="px-2 py- bg-[#E5BA0B] text-[#FFFFFF] rounded-full">P</div>
+                <div class="text-[] font-semibold">Hezekiah</div>
+            </a>
+        </div>
+        <div>
+            <div class="dropDown relative inline-block lg:hidden">
+                <button id="dropBtn" class="dropBtn font-bold text-3xl md:text-4xl" ><i class="ph ph-list"></i></button>
+                <button id="cancleBtn" class="hidden px-2.5 py-1 font-normal text-[0.8rem] bg-[#E8E8E8] rounded-full">X</button>
+                <div id="myDropdown" class="hidden pb-20 md:px-20 flex items-center flex-col absolute right-0 top-full min-w-[10rem] bg-white overflow-auto z-10 rounded-lg shadow-lg">
+                    <ul class="w-26 mt-3.5 flex flex-col gap-4 items-center ">
+                        <a class="block" href="index.html"><li>Home</li></a>
+                        <a class="block" href="about.html"><li>About</li></a>
+                        <a class="block" href="my_work.html"><li>My Work</li></a>
+                        <a class="block" href="blog/index.html"><li>Blog</li></a>
+                        <a class="block bg-[#E5BA0B] text-white px-3 py-2 rounded-[0.2rem]" href="contact.html"><li>Contact</li></a>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="hidden sm:hidden md:hidden lg:flex flex-row">
+                <ul class="flex flex-row gap-8">
+                    <a href="index.html"><li>Home</li></a>
+                    <a href="about.html"><li>About</li></a>
+                    <a href="my_work.html"><li>My Work</li></a>
+                    <a href="blog/index.html"><li>Blog</li></a>
+                    <a class="block bg-[#E5BA0B] text-white px-3 py-2 rounded-[0.5rem]" href="contact.html" class=""><li>contact</li></a>
+                </ul>
+
+            </div>           
+
+        </div>
+    </nav>
+    <main>
+
+        <section class="Hero bg-[#F9FAFB] px-8 pt-8 md:flex w-[100%] md:gap-10 md:pb-10 lg:px-20 ">
+            
+            <div class="flex flex-col gap-6 md:w-1/2">
+                <div class="flex flex-col gap-4">
+                    <h1 class="text-3xl lg:text-5xl text-[#132238] font-semibold ">Hello, I’m <br> P. Hezekiah Dike</h1>
+                    <p class="text-lg text-[#556070]">Author, educator, and cultural historian dedicated to preserving the
+                        traditions and history of the Awka people.Writer and community leader from Awka, sharing stories and
+                        history to keep our culture alive for future generations.</p>
+                    <button class="w-min px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">More </button>
+                </div>
+                <div class="grid grid-cols-3 w-[100%] h-auto gap-1">
+                    <div class="flex flex-col items-center py-2.5 bg-[#EDD8FF80] ">
+                        <h3 class="text-[#424E60]">1 Y.</h3>
+                        <p class="text-[#697484]">experience</p>
+                    </div>
+                    <div class="flex flex-col items-center py-2.5 bg-[#EDD8FF80] ">
+                        <h3 class="text-[#424E60]">20+</h3>
+                        <p class="text-[#697484]">Books</p>
+                    </div>
+                    <div class="flex flex-col items-center py-2.5 bg-[#EDD8FF80] ">
+                        <h3 class="text-[#424E60]">58</h3>
+                        <p class="text-[#697484]">Articles</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden md:block md:w-1/2 md:max-h-screen bg-cover rounded-2xl" style="background-image: url(./assets/images/PHD1.png); background-size: 110% 105%;">
+                <!-- <img class="md:object-cover md:max-h-full" src="./assets/images/PHD.png" alt="Peter_Hezekiah_Dike_picture"> -->
+            </div>
+        </section>
+        <section class="best_seller p-8 md:p-0 md:relative md:z-20">
+            <div class="md:flex  pt-10 md:pb-5 w-[100%] bg-white">
+                <div class="hidden md:block md:w-1/2"></div>
+                <div class="flex flex-col items-center"><h1 class="text-[#132238] text-2xl font-semibold">Best seller</h1></div>
+            </div>
+            <div class="Awka_history  md:bg-[#F9FAFB] md:flex  py-10  md:z-10  ">
+                
+                <div class="flex flex-col items-center md:block md:-mt-22 md:pl-18  md:absolute"><img class="w-1/2 rounded-2xl " src="./assets/images/cover_Awka_History_And_Tradition.jpg" alt="cover_Awka_History_And_Tradition"></div>
+                <div class="hidden md:block md:w-1/2"></div>
+                <div class=" md:w-1/2 flex flex-col gap-3 md:pr-18 items-center md:items-start">
+                    <h3 class="text-[#717171] text-2xl">Awka History and Traditions </h3>
+                    <p class="text-[#565454] text-[12px] text-center md:text-left">This book captures over two centuries of the history, culture, and traditions of the Awka people. Covering the period from 1800–2000, it reflects on key events, customs, and ceremonies that shaped the identity of the community. It also serves as a cultural preservation effort,</p>
+                    <a href="/more_Info.html"><button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">Case Study</button></a>
+                </div>
+            </div>
+            <div class="hidden md:block md:py-20"></div>
+        </section>
+        <section class="my_work bg-[#F9FAFB] px-8 py-20">
+            <div>
+                <div class="py-10 flex flex-col items-center">
+                    <h1>My work</h1>
+                </div>
+        
+                <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/cover_Awka_History_And_Tradition.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <a href="more_Info.html"><button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button></a>
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/Book_title.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button>
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/Book_title.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button>
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/Book_title.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button>
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/Book_title.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button>
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <div class="flex md:flex-col gap-5 bg-white py-5 px-3 rounded-lg">
+                        <div class="grid place-items-center  md:border-b-1 md:border-b-[#C5C5C5] md:px-15 md:py-10 "><img class="" src="./assets/images/Book_title.jpg" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 md:px-5">
+                            <div class="">
+                                <button class=" px-6 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">Book</button>
+                                <h3 class="text-[#132238] font-medium">Culture and Identity in Nigeria</h3>
+                            </div>
+        
+                            <div>
+                                <p class="text-[#373737] text-sm">Expanding beyond Awka, this book examines cultural identity
+                                    across Nigeria. It compares traditions across different ethnic groups while analyzing the
+                                    impact of globalization</p>
+                            </div>
+        
+                            <div>
+        
+                                <button class="border border-[#E5BA0B] text-[#E5BA0B] px-6 py-2">View info</button>
+                            </div>
+        
+                        </div>
+                    </div>                     
+ 
+                </div>
+
+                <div class="flex flex-col items-center mt-10"><a href="my_work.html"><button class=" px-10 py-2 bg-[#E5BA0B] text-white rounded-[0.2rem]">View all</button></a></div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="bg-[#E5BA0B] py-10 text-[Lao Sans Pro] ">
+        <div class="flex flex-col items-center gap-2">
+            <h1 class="md:text-lg">© 2025  Peter Hezekiah Dike All rights reserved</h1>
+            <p class="text-sm">Crafted with words & ideas that connect.</p>
+            <div class="flex gap-3">
+                <a class="bg-[#F3F3F3] px-2 py-2 rounded-2xl" href="bg-blue text-white"><img class="w-6  md:w-8 lg:w-8" src="./assets/images/linkedin.png" alt=""></a>
+                <a class="bg-[#F3F3F3] px-2 py-2 rounded-2xl" href="bg-blue text-white"><img class="w-6  md:w-8 lg:w-8" src="./assets/images/facebook.png" alt=""></a>
+                <a class="bg-[#F3F3F3] px-2 py-2 rounded-2xl" href="bg-blue text-white"><img class="w-6  md:w-8 lg:w-8" src="./assets/images/instagram.png" alt=""></a>
+                <a class="bg-[#F3F3F3] px-2 py-2 rounded-2xl" href="bg-blue text-white"><img class="w-6  md:w-8 lg:w-8" src="./assets/images/twitter.png" alt=""></a>
+            </div>
+        </div>
+
+    </footer>
+    <script src="./assets/js/main.js"></script>
+    <noscript>
+    <style>
+        #myDropdown {
+            display: block !important;
+            /* Always show if no script */
+            position: static !important;
+            /* Inline, so it doesn’t overflow */
+            width: auto !important;
+        }
+    
+        #dropBtn,
+        #cancleBtn {
+            display: none !important;
+            /* Hide toggle buttons if JS is off */
+        }
+    </style>
+    </noscript>
+</body>
+</html>
